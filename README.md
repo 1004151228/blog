@@ -7,6 +7,8 @@
 
 [可口可乐已经有 130 多年历史、全球市占率碾压，为什么还要每年花几十亿美元打广告？](https://github.com/1004151228/blog/issues/28)
 
+[黄仁勋被问「你见过最聪明的人是谁」，他一个名字都没说](https://github.com/1004151228/blog/issues/36)
+
 ### 行业标杆
 
 [软件工程师职级胜任力框架（engineer level & competency framework）](https://github.com/1004151228/blog/issues/3)
